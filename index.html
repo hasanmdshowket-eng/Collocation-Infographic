@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Collocations Guide</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lora (serif) and Open Sans (sans-serif) fonts -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap');
+        
+        /* Apply Lora to headings */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Lora', serif;
+        }
+        
+        /* Apply Open Sans to body text for readability */
+        body, p, li, td, th, span, code, div, button {
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        /* Base body styling */
+        body {
+            @apply bg-slate-100 text-gray-700 leading-relaxed;
+        }
+
+        /* Main heading */
+        h1 {
+            @apply text-3xl md:text-5xl font-extrabold text-indigo-800 mb-2;
+            font-family: 'Lora', serif; /* Explicitly ensure Lora */
+        }
+
+        /* Custom styles for cards to enhance structure */
+        .info-card {
+            @apply bg-white rounded-2xl shadow-xl overflow-hidden p-6 md:p-8 mb-10 border-t-4 border-indigo-500;
+        }
+        .info-card h3 {
+            @apply text-3xl font-bold text-indigo-700 mb-5 flex items-center;
+        }
+        .info-card h4 {
+            @apply text-xl font-semibold text-gray-800 mb-3 mt-6;
+            font-family: 'Lora', serif; /* Ensure h4 is serif */
+        }
+        
+        /* Custom list style */
+        .custom-list li {
+            @apply relative pl-7 mb-2 text-gray-600;
+        }
+        .custom-list li::before {
+            content: '✓';
+            @apply absolute left-0 top-1 text-indigo-500 font-bold;
+        }
+
+        /* Table styling */
+        .custom-table {
+            @apply w-full text-left;
+        }
+        .custom-table th {
+            @apply p-4 font-semibold text-slate-700 bg-slate-50 border-b border-slate-200;
+        }
+        .custom-table td {
+            @apply p-4 text-gray-600;
+        }
+        .custom-table tbody tr {
+            @apply border-b border-slate-100;
+        }
+        .custom-table .example-tag {
+            @apply px-2 py-1 bg-indigo-100 text-indigo-800 rounded-md text-sm font-medium;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-6 md:p-10">
+
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1>Your Guide to Sounding More Academic</h1>
+            <p class="text-xl md:text-2xl font-light text-gray-600 mt-2">Mastering Collocations: The "Magic" of Word Partners</p>
+        </header>
+
+        <!-- Introduction Card -->
+        <section class="info-card">
+            <h3>
+                <!-- SVG Icon: Lightbulb -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-4 text-indigo-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M12 21v-1m0-8c-3.866 0-7 3.134-7 7h14c0-3.866-3.134-7-7-7z" />
+                </svg>
+                Why Collocations Are a Game-Changer
+            </h3>
+            <p class="mb-5">
+                If your academic writing feels correct but doesn't *sound* right, collocations are the secret. They are word partners that fit together perfectly, making your writing more natural and professional. For example, we say "heavy traffic," not "thick traffic."
+            </p>
+            <ul class="custom-list">
+                <li>Improve fluency and make your writing flow smoothly.</li>
+                <li>Enhance clarity with precise and expected word pairings.</li>
+                <li>Sound more professional and credible to professors.</li>
+                <li>Achieve higher scores on tests like the IELTS.</li>
+            </ul>
+
+            <!-- Collocations vs. Idioms -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-8">
+                <div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-lg p-5">
+                    <h4 class="text-blue-800 font-bold text-lg mt-0 mb-2" style="font-family: 'Lora', serif;">Collocations</h4>
+                    <p class="text-blue-700 text-sm mb-3">The meaning is clear from the individual words.</p>
+                    <code class="bg-blue-100 text-blue-900 px-2 py-1 rounded">Example: fast food, make the bed</code>
+                </div>
+                <div class="bg-purple-50 border-l-4 border-purple-400 rounded-r-lg p-5">
+                    <h4 class="text-purple-800 font-bold text-lg mt-0 mb-2" style="font-family: 'Lora', serif;">Idioms</h4>
+                    <p class="text-purple-700 text-sm mb-3">The meaning is figurative and cannot be guessed.</p>
+                    <code class="bg-purple-100 text-purple-900 px-2 py-1 rounded">Example: a can of worms</code>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1. Common Patterns -->
+        <section class="info-card">
+            <h3>
+                <!-- SVG Icon: Grid -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-4 text-indigo-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                </svg>
+                1. Common Collocation Patterns
+            </h3>
+            <p class="mb-6">
+                You don't have to learn collocations one by one. Recognizing these predictable grammatical patterns makes them much easier to spot, learn, and use.
+            </p>
+            <div class="overflow-x-auto rounded-lg border border-slate-200">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>Pattern Type</th>
+                            <th>Explanation</th>
+                            <th>Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-medium text-gray-800">Adjective + Noun</td>
+                            <td>Describes things and concepts with precision.</td>
+                            <td><span class="example-tag">significant impact</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-gray-800">Verb + Noun</td>
+                            <td>Expresses actions clearly and professionally.</td>
+                            <td><span class="example-tag">conduct research</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-gray-800">Noun + Noun</td>
+                            <td>Combines nouns to create a specific concept.</td>
+                            <td><span class="example-tag">academic achievement</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-gray-800">Verb + Adverb</td>
+                            <td>Describes how an action is performed.</td>
+                            <td><span class="example-tag">change dramatically</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-gray-800">Adverb + Adjective</td>
+                            <td>Adds intensity or detail to a description.</td>
+                            <td><span class="example-tag">highly controversial</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-gray-800">Verb + Preposition</td>
+                            <td>Links a verb to an object or idea.</td>
+                            <td><span class="example-tag">focus on</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-medium text-gray-800">Adjective + Preposition</td>
+                            <td>Connects an adjective to a noun or clause.</td>
+                            <td><span class="example-tag">closely associated with</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. Essential Toolkit -->
+        <section class="info-card">
+            <h3>
+                <!-- SVG Icon: Briefcase -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-4 text-indigo-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m16 6v2a2 2 0 01-2 2H3a2 2 0 01-2-2v-2m16-2l-2-6H5L3 10m18 0z" />
+                </svg>
+                2. Essential Collocations for Your Toolkit
+            </h3>
+            <p class="mb-4">
+                Use this curated list of powerful collocations to build stronger, clearer arguments in your academic papers.
+            </p>
+
+            <h4>For Discussing Research and Evidence</h4>
+            <ul class="list-disc list-outside pl-6 text-gray-600 space-y-2">
+                <li><strong class="text-gray-800">Conduct research:</strong> The formal way to say "do research."</li>
+                <li><strong class="text-gray-800">Relevant literature:</strong> The standard term for the articles and books you review.</li>
+                <li><strong class="text-gray-800">Empirical evidence:</strong> Data gathered through observation or experimentation.</li>
+                <li><strong class="text-gray-800">Critical analysis:</strong> The process of evaluating sources or data in a deep, thoughtful way.</li>
+            </ul>
+
+            <h4>For Presenting Arguments and Findings</h4>
+            <ul class="list-disc list-outside pl-6 text-gray-600 space-y-2">
+                <li><strong class="text-gray-800">Present findings:</strong> A professional way to introduce your results.</li>
+                <li><strong class="text-gray-800">Provide evidence:</strong> Shows that your claims are supported by data or facts.</li>
+                <li><strong class="text-gray-800">Support the hypothesis:</strong> Indicates your findings align with your initial prediction.</li>
+                <li><strong class="text-gray-800">Draw a conclusion:</strong> The classic, formal phrase to summarize your key takeaway.</li>
+            </ul>
+
+            <h4>For Expressing Cause, Effect, and Importance</h4>
+            <ul class="list-disc list-outside pl-6 text-gray-600 space-y-2">
+                <li><strong class="text-gray-800">Play a crucial role in:</strong> Highlights that something is extremely important.</li>
+                <li><strong class="text-gray-800">Have a significant impact on:</strong> Describes a strong effect or influence.</li>
+                <li><strong class="text-gray-800">Contribute to:</strong> A formal way to say something is one of the causes.</li>
+                <li><strong class="text-gray-800">Key factor influencing:</strong> Identifies one of the primary reasons behind a trend.</li>
+            </ul>
+        </section>
+
+        <!-- 3. Tricky Pairs -->
+        <section class="info-card">
+            <h3>
+                <!-- SVG Icon: Warning Triangle -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-4 text-indigo-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.876c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                </svg>
+                3. A Special Focus: Tricky Adjective + Preposition Pairs
+            </h3>
+            <p class="mb-4">
+                This pattern is a frequent source of errors, often due to translating directly from a first language (L1 interference). For example, the incorrect "upset in something" is a literal translation.
+            </p>
+            <p class="mb-6">
+                This pattern is tricky because sometimes the preposition can change with no change in meaning, while other times it changes the meaning completely.
+            </p>
+
+            <div class="space-y-6">
+                <!-- Meaning Stays the Same -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <div class="bg-gray-100 p-4">
+                        <h4 class="text-gray-800 font-semibold text-lg mt-0 mb-0" style="font-family: 'Lora', serif;">Meaning Stays the Same</h4>
+                    </div>
+                    <ul class="p-5 text-gray-600 space-y-2">
+                        <li>I was amazed <span class="font-bold text-teal-700 bg-teal-50 px-1 rounded">at / by</span> his skill.</li>
+                        <li>She was shocked <span class="font-bold text-teal-700 bg-teal-50 px-1 rounded">at / by</span> the news.</li>
+                        <li>He was annoyed <span class="font-bold text-teal-700 bg-teal-50 px-1 rounded">at / by</span> the delay.</li>
+                    </ul>
+                </div>
+                <!-- Meaning Changes -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <div class="bg-gray-100 p-4">
+                        <h4 class="text-gray-800 font-semibold text-lg mt-0 mb-0" style="font-family: 'Lora', serif;">Meaning Changes</h4>
+                    </div>
+                    <ul class="p-5 text-gray-600 space-y-3">
+                        <li>I am grateful <span class="font-bold text-rose-700 bg-rose-50 px-1 rounded">for</span> your help. (something)</li>
+                        <li>I am grateful <span class="font-bold text-rose-700 bg-rose-50 px-1 rounded">to</span> you. (someone)</li>
+                        
+                        <hr class="my-2">
+                        
+                        <li>He was punished <span class="font-bold text-rose-700 bg-rose-50 px-1 rounded">for</span> his crime. (reason)</li>
+                        <li>He was punished <span class="font-bold text-rose-700 bg-rose-50 px-1 rounded">with</span> a fine. (type)</li>
+                        
+                        <hr class="my-2">
+
+                        <li>The child was frightened <span class="font-bold text-rose-700 bg-rose-50 px-1 rounded">of</span> the dark. (fear)</li>
+                        <li>I was frightened <span class="font-bold text-rose-700 bg-rose-50 px-1 rounded">for</span> her safety. (concern)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Common Pitfalls -->
+        <section class="info-card">
+            <h3>
+                <!-- SVG Icon: X Circle -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-4 text-indigo-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                4. Common Pitfalls and How to Avoid Them
+            </h3>
+
+            <!-- Pitfall 1: Synonyms -->
+            <h4>Synonyms Are Not Always Interchangeable</h4>
+            <p class="mb-4">
+                A common mistake is assuming synonyms can be used in the same collocations. The choice of word can change the required sentence structure.
+            </p>
+            <div class="space-y-3 p-4 bg-slate-50 rounded-lg">
+                <div class="flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 text-green-600 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                    </svg>
+                    <code class="text-gray-700">Parents can <span class="font-bold">help</span> their children (to) prepare...</span></code>
+                </div>
+                <div class="flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 text-red-600 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" />
+                    </svg>
+                    <code class="text-gray-700">Parents can <span class="font-bold">assist</span> their children to prepare...</span></code>
+                </div>
+                <div class="flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 text-green-600 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                    </svg>
+                    <code class="text-gray-700">Parents can <span class="font-bold">assist</span> their children <span class="font-bold text-indigo-700">in</span> preparing...</span></code>
+                </div>
+            </div>
+
+            <!-- Pitfall 2: Word Forms -->
+            <h4>Word Forms Matter</h4>
+            <p class="mb-4">
+                Changing a word's part of speech (e.g., verb to noun) often requires changing the entire collocation, including prepositions.
+            </p>
+            <div class="space-y-3 p-4 bg-slate-50 rounded-lg">
+                <div class="flex items-center">
+                    <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full mr-3">Verb</span>
+                    <code class="text-gray-700">My grandfather <span class="font-bold">influenced</span> me greatly. (No preposition)</span></code>
+                </div>
+                <div class="flex items-center">
+                    <span class="text-xs font-semibold bg-gray-200 text-gray-700 px-2 py-0.5 rounded-full mr-3">Noun</span>
+                    <code class="text-gray-700">My grandfather had a great <span class="font-bold text-indigo-700">influence on</span> me.</span></code>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 5. Your Strategy -->
+        <section class="info-card bg-indigo-700 text-white !border-indigo-800">
+            <h3 class="!text-white">
+                <!-- SVG Icon: Checklist -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-4 text-white flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                </svg>
+                5. Your Strategy for Mastering Collocations
+            </h3>
+            <p class="text-indigo-100 mb-8">
+                Ready to start building your academic vocabulary? Here are four practical, empowering steps you can take to master collocations.
+            </p>
+
+            <div class="space-y-5">
+                <div class="flex items-start">
+                    <span class="flex-shrink-0 w-9 h-9 bg-white bg-opacity-25 text-indigo-100 font-bold text-lg rounded-full flex items-center justify-center mr-4">1</span>
+                    <div>
+                        <h4 class_="font-semibold text-lg text-white mt-1 mb-1" style="font-family: 'Lora', serif; margin: 4px 0 2px 0; color: white; font-size: 1.25rem; font-weight: 600;">Notice and Record</h4>
+                        <p class="text-indigo-100">Keep a vocabulary journal. When you learn a new word, don't just write the definition. Add its common collocations (e.g., for "research," add "conduct," "publish").</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <span class="flex-shrink-0 w-9 h-9 bg-white bg-opacity-25 text-indigo-100 font-bold text-lg rounded-full flex items-center justify-center mr-4">2</span>
+                    <div>
+                        <h4 class_="font-semibold text-lg text-white mt-1 mb-1" style="font-family: 'Lora', serif; margin: 4px 0 2px 0; color: white; font-size: 1.25rem; font-weight: 600;">Use a Collocation Dictionary</h4>
+                        <p class="text-indigo-100">When you're writing and a word combination feels uncertain, look it up! Online collocation dictionaries are excellent tools for checking your choices.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <span class="flex-shrink-0 w-9 h-9 bg-white bg-opacity-25 text-indigo-100 font-bold text-lg rounded-full flex items-center justify-center mr-4">3</span>
+                    <div>
+                        <h4 class_="font-semibold text-lg text-white mt-1 mb-1" style="font-family: 'Lora', serif; margin: 4px 0 2px 0; color: white; font-size: 1.25rem; font-weight: 600;">Read Actively</h4>
+                        <p class="text-indigo-100">Turn your reading into a treasure hunt. When reading academic articles, highlight or write down word pairings that authors use that seem useful or new.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <span class="flex-shrink-0 w-9 h-9 bg-white bg-opacity-25 text-indigo-100 font-bold text-lg rounded-full flex items-center justify-center mr-4">4</span>
+                    <div>
+                        <h4 class_="font-semibold text-lg text-white mt-1 mb-1" style="font-family: 'Lora', serif; margin: 4px 0 2px 0; color: white; font-size: 1.25rem; font-weight: 600;">Practice Deliberately</h4>
+                        <p class="text-indigo-100">Knowledge becomes a skill through practice. Challenge yourself to use 2-3 new collocations from your journal in every new assignment you write.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 mb-6">
+            <p class="text-xl font-semibold text-indigo-700" style="font-family: 'Lora', serif;">You are on your way to writing with clarity, confidence, and credibility.</p>
+            <p class="text-gray-600 mt-1">Happy writing!</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
